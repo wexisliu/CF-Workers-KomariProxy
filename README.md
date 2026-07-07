@@ -1,6 +1,6 @@
 # CF-Workers-KomariProxy
 
-`CF-Workers-KomariProxy` 是一个基于 Cloudflare Workers 的**轻量级安全反向代理网关**，专为 [Komari](https://www.google.com/search?q=https://github.com/KomariFox/Komari) 服务器监控探针设计。
+`CF-Workers-KomariProxy` 是一个基于 Cloudflare Workers 的**轻量级安全反向代理网关**，专为 [Komari]([https://github.com/komari-monitor/komari) 服务器监控探针设计。
 
 通过在边缘节点拦截特定的敏感路径，本项目能够实现在**保持前台实时监控完全一致**的同时，**彻底封禁后台管理访问**，极大地提升了探针公开展示时的安全性。
 
